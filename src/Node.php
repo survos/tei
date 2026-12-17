@@ -26,7 +26,13 @@ abstract class Node
 
     public function text(): string
     {
-        return trim(implode('', array_map(static fn ($child) => is_string($child) ? $child : $child->text(), $this->content)));
+        return trim($this->innerText());
+    }
+
+    // Spaces just inside an inline tag can separate two words in its parent.
+    private function innerText(): string
+    {
+        return implode('', array_map(static fn ($child) => is_string($child) ? $child : $child->innerText(), $this->content));
     }
 
     /** @return iterable<Stage> */

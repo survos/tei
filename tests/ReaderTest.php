@@ -62,6 +62,13 @@ final class ReaderTest extends TestCase
         self::assertSame('bold', $rows[0]->content[0]->rend);
     }
 
+    public function testInlineWhitespaceSeparatesWords(): void
+    {
+        $xml = '<TEI.2><p>One <hi rend="bold">small </hi>step.</p></TEI.2>';
+        [$p] = iterator_to_array((new Reader())->transcript($xml));
+        self::assertSame('One small step.', $p->text());
+    }
+
     public function testInvalidTranscriptFailsExplicitly(): void
     {
         $this->expectException(\InvalidArgumentException::class);
