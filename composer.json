@@ -1,0 +1,25 @@
+{
+    "name": "survos/tei",
+    "description": "Typed TEI drama and interview transcript readers with ordered speech, line and stage cues.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "survos/slugline": "^2.47.19"
+    },
+    "autoload": {
+        "psr-4": {
+            "Survos\\Tei\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Survos\\Tei\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.0"
+    }
+}
