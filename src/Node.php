@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Survos\Tei;
 
-use Survos\Slugline\Xml\Mapping\Attr;
-use Survos\Slugline\Xml\Mapping\MixedContent;
+use Survos\XmlMapper\Mapping\Attr;
+use Survos\XmlMapper\Mapping\MixedContent;
 
-/** Ordered mixed content of the ShakeDraCor drama profile. */
+/** Ordered mixed content shared by the supported TEI elements. */
 abstract class Node
 {
     #[Attr('{http://www.w3.org/XML/1998/namespace}id')] public ?string $id = null;

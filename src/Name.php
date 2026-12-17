@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Survos\Tei;
 
-use Survos\Slugline\Xml\Mapping\Element;
+use Survos\XmlMapper\Mapping\Element;
 
-#[Element('name')]
+#[Element('name', inline: true)]
 final class Name extends Node
 {
 }

@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Survos\Tei;
 
-use Survos\Slugline\Xml\Mapper;
+use Survos\XmlMapper\Mapper;
 
-/** The drama profile keeps mixed content. The interview profile preserves turn boundaries. */
+/** Read ordered TEI body content or extract transcript turns and paragraphs. */
 final class Reader
 {
     public const string NS = 'http://www.tei-c.org/ns/1.0';

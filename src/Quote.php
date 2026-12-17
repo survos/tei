@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Survos\Tei;
 
-use Survos\Slugline\Xml\Mapping\Element;
+use Survos\XmlMapper\Mapping\Element;
 
-#[Element('q')]
+#[Element('q', inline: true)]
 final class Quote extends Node
 {
 }

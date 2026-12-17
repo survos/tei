@@ -1,13 +1,13 @@
 {
     "name": "survos/tei",
-    "description": "Typed TEI drama and interview transcript readers with ordered speech, line and stage cues.",
+    "description": "Read Text Encoding Initiative (TEI) XML into typed PHP objects with ordered mixed content.",
     "type": "library",
     "license": "MIT",
     "require": {
         "php": "^8.4",
         "ext-dom": "*",
         "ext-libxml": "*",
-        "survos/slugline": "^2.47.19"
+        "survos/xml-mapper": "^2.47.29"
     },
     "autoload": {
         "psr-4": {
